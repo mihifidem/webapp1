@@ -1,0 +1,9 @@
+services:
+  django:
+    build: .
+    container_name: django_basic
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/app
+    restart: always
